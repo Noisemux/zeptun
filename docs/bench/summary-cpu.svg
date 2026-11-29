@@ -4,11 +4,11 @@
 <text x="12" y="36" font-size="11" fill="#64748b">GitHub-hosted runner &#183; lower is better</text>
 <text x="120" y="58" text-anchor="end" font-size="11" fill="#475569">zeptun</text>
 <rect x="128" y="46" width="120" height="13" rx="2" fill="#2563eb"/>
-<text x="256" y="59" font-size="11" fill="#0f172a">151 %</text>
+<text x="256" y="59" font-size="11" fill="#0f172a">137 %</text>
 <text x="120" y="78" text-anchor="end" font-size="11" fill="#475569">hev-socks5-tunnel</text>
-<rect x="128" y="66" width="150" height="13" rx="2" fill="#94a3b8"/>
-<text x="286" y="79" font-size="11" fill="#0f172a">189 %</text>
+<rect x="128" y="66" width="165" height="13" rx="2" fill="#94a3b8"/>
+<text x="301" y="79" font-size="11" fill="#0f172a">187 %</text>
 <text x="120" y="98" text-anchor="end" font-size="11" fill="#475569">tun2socks</text>
 <rect x="128" y="86" width="238" height="13" rx="2" fill="#94a3b8"/>
-<text x="374" y="99" font-size="11" fill="#0f172a">299 %</text>
+<text x="374" y="99" font-size="11" fill="#0f172a">269 %</text>
 </svg>

@@ -4,41 +4,41 @@
 <text x="16" y="42" font-size="12" fill="#64748b">median of the repeats &#183; lower is better</text>
 <text x="16" y="68" font-size="12" font-weight="600" fill="#334155">rr</text>
 <text x="142" y="90" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="76" width="130" height="16" rx="3" fill="#2563eb"/>
-<text x="288" y="90" font-size="12" fill="#0f172a">113 us</text>
+<rect x="150" y="76" width="94" height="16" rx="3" fill="#2563eb"/>
+<text x="252" y="90" font-size="12" fill="#0f172a">98.00 us</text>
 <text x="142" y="114" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="100" width="126" height="16" rx="3" fill="#64748b"/>
-<text x="284" y="114" font-size="12" fill="#0f172a">109 us</text>
+<rect x="150" y="100" width="87" height="16" rx="3" fill="#64748b"/>
+<text x="245" y="114" font-size="12" fill="#0f172a">91.00 us</text>
 <text x="142" y="138" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="124" width="129" height="16" rx="3" fill="#0f766e"/>
-<text x="287" y="138" font-size="12" fill="#0f172a">112 us</text>
+<rect x="150" y="124" width="92" height="16" rx="3" fill="#0f766e"/>
+<text x="250" y="138" font-size="12" fill="#0f172a">96.00 us</text>
 <text x="142" y="162" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="148" width="194" height="16" rx="3" fill="#b45309"/>
-<text x="352" y="162" font-size="12" fill="#0f172a">168 us</text>
+<rect x="150" y="148" width="142" height="16" rx="3" fill="#b45309"/>
+<text x="300" y="162" font-size="12" fill="#0f172a">148 us</text>
 <text x="16" y="202" font-size="12" font-weight="600" fill="#334155">rr-8x1k</text>
 <text x="142" y="224" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="210" width="212" height="16" rx="3" fill="#2563eb"/>
-<text x="370" y="224" font-size="12" fill="#0f172a">184 us</text>
+<rect x="150" y="210" width="359" height="16" rx="3" fill="#2563eb"/>
+<text x="517" y="224" font-size="12" fill="#0f172a">372 us</text>
 <text x="142" y="248" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="234" width="173" height="16" rx="3" fill="#64748b"/>
-<text x="331" y="248" font-size="12" fill="#0f172a">150 us</text>
+<rect x="150" y="234" width="299" height="16" rx="3" fill="#64748b"/>
+<text x="457" y="248" font-size="12" fill="#0f172a">310 us</text>
 <text x="142" y="272" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="258" width="244" height="16" rx="3" fill="#0f766e"/>
-<text x="402" y="272" font-size="12" fill="#0f172a">211 us</text>
+<rect x="150" y="258" width="399" height="16" rx="3" fill="#0f766e"/>
+<text x="557" y="272" font-size="12" fill="#0f172a">414 us</text>
 <text x="142" y="296" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="282" width="418" height="16" rx="3" fill="#b45309"/>
-<text x="576" y="296" font-size="12" fill="#0f172a">362 us</text>
+<rect x="150" y="282" width="529" height="16" rx="3" fill="#b45309"/>
+<text x="687" y="296" font-size="12" fill="#0f172a">548 us</text>
 <text x="16" y="336" font-size="12" font-weight="600" fill="#334155">crr</text>
 <text x="142" y="358" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="344" width="457" height="16" rx="3" fill="#2563eb"/>
-<text x="615" y="358" font-size="12" fill="#0f172a">396 us</text>
+<rect x="150" y="344" width="517" height="16" rx="3" fill="#2563eb"/>
+<text x="675" y="358" font-size="12" fill="#0f172a">536 us</text>
 <text x="142" y="382" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="368" width="342" height="16" rx="3" fill="#64748b"/>
-<text x="500" y="382" font-size="12" fill="#0f172a">296 us</text>
+<rect x="150" y="368" width="407" height="16" rx="3" fill="#64748b"/>
+<text x="565" y="382" font-size="12" fill="#0f172a">422 us</text>
 <text x="142" y="406" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="392" width="363" height="16" rx="3" fill="#0f766e"/>
-<text x="521" y="406" font-size="12" fill="#0f172a">314 us</text>
+<rect x="150" y="392" width="438" height="16" rx="3" fill="#0f766e"/>
+<text x="596" y="406" font-size="12" fill="#0f172a">454 us</text>
 <text x="142" y="430" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
 <rect x="150" y="416" width="680" height="16" rx="3" fill="#b45309"/>
-<text x="838" y="430" font-size="12" fill="#0f172a">588 us</text>
+<text x="838" y="430" font-size="12" fill="#0f172a">704 us</text>
 </svg>
