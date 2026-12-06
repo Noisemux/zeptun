@@ -198,12 +198,12 @@ def summary(rows, out_dir, dest):
     for row in rows:
         if row["scenario"] != "tcp-down-10" or row["engine"] not in wanted:
             continue
-        if "rss_after_kb" not in row:
+        if "pss_after_kb" not in row:
             continue
         settle = max(settle, row.get("settle_s", 0))
         peak, rest = memory.setdefault(NAMES.get(row["engine"], row["engine"]), ([], []))
-        peak.append(row["rss_kb"] / 1024.0)
-        rest.append(row["rss_after_kb"] / 1024.0)
+        peak.append(row["pss_kb"] / 1024.0)
+        rest.append(row["pss_after_kb"] / 1024.0)
     if memory:
         ordered = [
             (name, (statistics.median(peak), statistics.median(rest)))
@@ -310,9 +310,9 @@ def main():
     settle = 0
     for row in rows:
         entry = paired.setdefault((row["engine"], row["scenario"]), ([], []))
-        entry[0].append(row["rss_kb"] / 1024.0)
-        if "rss_after_kb" in row:
-            entry[1].append(row["rss_after_kb"] / 1024.0)
+        entry[0].append(row["pss_kb"] / 1024.0)
+        if "pss_after_kb" in row:
+            entry[1].append(row["pss_after_kb"] / 1024.0)
             settle = max(settle, row.get("settle_s", 0))
     if paired:
         engines = sorted({key[0] for key in paired}, key=lambda name: (0 if name.startswith("zeptun") else 1, name))
