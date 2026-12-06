@@ -4,54 +4,54 @@
 <text x="16" y="42" font-size="12" fill="#64748b">median of the repeats &#183; higher is better</text>
 <text x="16" y="68" font-size="12" font-weight="600" fill="#334155">tcp-up-1</text>
 <text x="142" y="90" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="76" width="346" height="16" rx="3" fill="#2563eb"/>
-<text x="504" y="90" font-size="12" fill="#0f172a">14.72 Gbit/s</text>
+<rect x="150" y="76" width="330" height="16" rx="3" fill="#2563eb"/>
+<text x="488" y="90" font-size="12" fill="#0f172a">17.99 Gbit/s</text>
 <text x="142" y="114" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="100" width="560" height="16" rx="3" fill="#64748b"/>
-<text x="718" y="114" font-size="12" fill="#0f172a">23.81 Gbit/s</text>
+<rect x="150" y="100" width="496" height="16" rx="3" fill="#64748b"/>
+<text x="654" y="114" font-size="12" fill="#0f172a">27.07 Gbit/s</text>
 <text x="142" y="138" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="124" width="353" height="16" rx="3" fill="#0f766e"/>
-<text x="511" y="138" font-size="12" fill="#0f172a">15.04 Gbit/s</text>
+<rect x="150" y="124" width="348" height="16" rx="3" fill="#0f766e"/>
+<text x="506" y="138" font-size="12" fill="#0f172a">18.98 Gbit/s</text>
 <text x="142" y="162" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="148" width="163" height="16" rx="3" fill="#b45309"/>
-<text x="321" y="162" font-size="12" fill="#0f172a">6.94 Gbit/s</text>
+<rect x="150" y="148" width="162" height="16" rx="3" fill="#b45309"/>
+<text x="320" y="162" font-size="12" fill="#0f172a">8.85 Gbit/s</text>
 <text x="16" y="202" font-size="12" font-weight="600" fill="#334155">tcp-up-10</text>
 <text x="142" y="224" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="210" width="598" height="16" rx="3" fill="#2563eb"/>
-<text x="756" y="224" font-size="12" fill="#0f172a">25.44 Gbit/s</text>
+<rect x="150" y="210" width="546" height="16" rx="3" fill="#2563eb"/>
+<text x="704" y="224" font-size="12" fill="#0f172a">29.80 Gbit/s</text>
 <text x="142" y="248" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="234" width="654" height="16" rx="3" fill="#64748b"/>
-<text x="812" y="248" font-size="12" fill="#0f172a">27.82 Gbit/s</text>
+<rect x="150" y="234" width="603" height="16" rx="3" fill="#64748b"/>
+<text x="761" y="248" font-size="12" fill="#0f172a">32.90 Gbit/s</text>
 <text x="142" y="272" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="258" width="602" height="16" rx="3" fill="#0f766e"/>
-<text x="760" y="272" font-size="12" fill="#0f172a">25.61 Gbit/s</text>
+<rect x="150" y="258" width="580" height="16" rx="3" fill="#0f766e"/>
+<text x="738" y="272" font-size="12" fill="#0f172a">31.66 Gbit/s</text>
 <text x="142" y="296" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="282" width="233" height="16" rx="3" fill="#b45309"/>
-<text x="391" y="296" font-size="12" fill="#0f172a">9.92 Gbit/s</text>
+<rect x="150" y="282" width="229" height="16" rx="3" fill="#b45309"/>
+<text x="387" y="296" font-size="12" fill="#0f172a">12.49 Gbit/s</text>
 <text x="16" y="336" font-size="12" font-weight="600" fill="#334155">tcp-down-1</text>
 <text x="142" y="358" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="344" width="365" height="16" rx="3" fill="#2563eb"/>
-<text x="523" y="358" font-size="12" fill="#0f172a">15.53 Gbit/s</text>
+<rect x="150" y="344" width="336" height="16" rx="3" fill="#2563eb"/>
+<text x="494" y="358" font-size="12" fill="#0f172a">18.35 Gbit/s</text>
 <text x="142" y="382" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="368" width="339" height="16" rx="3" fill="#64748b"/>
-<text x="497" y="382" font-size="12" fill="#0f172a">14.43 Gbit/s</text>
+<rect x="150" y="368" width="349" height="16" rx="3" fill="#64748b"/>
+<text x="507" y="382" font-size="12" fill="#0f172a">19.05 Gbit/s</text>
 <text x="142" y="406" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="392" width="340" height="16" rx="3" fill="#0f766e"/>
-<text x="498" y="406" font-size="12" fill="#0f172a">14.49 Gbit/s</text>
+<rect x="150" y="392" width="384" height="16" rx="3" fill="#0f766e"/>
+<text x="542" y="406" font-size="12" fill="#0f172a">20.97 Gbit/s</text>
 <text x="142" y="430" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="416" width="91" height="16" rx="3" fill="#b45309"/>
-<text x="249" y="430" font-size="12" fill="#0f172a">3.87 Gbit/s</text>
+<rect x="150" y="416" width="100" height="16" rx="3" fill="#b45309"/>
+<text x="258" y="430" font-size="12" fill="#0f172a">5.50 Gbit/s</text>
 <text x="16" y="470" font-size="12" font-weight="600" fill="#334155">tcp-down-10</text>
 <text x="142" y="492" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="478" width="678" height="16" rx="3" fill="#2563eb"/>
-<text x="836" y="492" font-size="12" fill="#0f172a">28.82 Gbit/s</text>
+<rect x="150" y="478" width="620" height="16" rx="3" fill="#2563eb"/>
+<text x="778" y="492" font-size="12" fill="#0f172a">33.84 Gbit/s</text>
 <text x="142" y="516" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="502" width="653" height="16" rx="3" fill="#64748b"/>
-<text x="811" y="516" font-size="12" fill="#0f172a">27.77 Gbit/s</text>
+<rect x="150" y="502" width="590" height="16" rx="3" fill="#64748b"/>
+<text x="748" y="516" font-size="12" fill="#0f172a">32.20 Gbit/s</text>
 <text x="142" y="540" text-anchor="end" font-size="12" fill="#475569">hev</text>
 <rect x="150" y="526" width="680" height="16" rx="3" fill="#0f766e"/>
-<text x="838" y="540" font-size="12" fill="#0f172a">28.90 Gbit/s</text>
+<text x="838" y="540" font-size="12" fill="#0f172a">37.06 Gbit/s</text>
 <text x="142" y="564" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="550" width="191" height="16" rx="3" fill="#b45309"/>
-<text x="349" y="564" font-size="12" fill="#0f172a">8.16 Gbit/s</text>
+<rect x="150" y="550" width="182" height="16" rx="3" fill="#b45309"/>
+<text x="340" y="564" font-size="12" fill="#0f172a">9.97 Gbit/s</text>
 </svg>
