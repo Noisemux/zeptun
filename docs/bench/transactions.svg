@@ -5,40 +5,40 @@
 <text x="16" y="68" font-size="12" font-weight="600" fill="#334155">rr</text>
 <text x="142" y="90" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
 <rect x="150" y="76" width="173" height="16" rx="3" fill="#2563eb"/>
-<text x="331" y="90" font-size="12" fill="#0f172a">13527 tps</text>
+<text x="331" y="90" font-size="12" fill="#0f172a">14000 tps</text>
 <text x="142" y="114" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="100" width="191" height="16" rx="3" fill="#64748b"/>
-<text x="349" y="114" font-size="12" fill="#0f172a">14928 tps</text>
+<rect x="150" y="100" width="193" height="16" rx="3" fill="#64748b"/>
+<text x="351" y="114" font-size="12" fill="#0f172a">15575 tps</text>
 <text x="142" y="138" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="124" width="184" height="16" rx="3" fill="#0f766e"/>
-<text x="342" y="138" font-size="12" fill="#0f172a">14345 tps</text>
+<rect x="150" y="124" width="181" height="16" rx="3" fill="#0f766e"/>
+<text x="339" y="138" font-size="12" fill="#0f172a">14617 tps</text>
 <text x="142" y="162" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="148" width="139" height="16" rx="3" fill="#b45309"/>
-<text x="297" y="162" font-size="12" fill="#0f172a">10869 tps</text>
+<rect x="150" y="148" width="142" height="16" rx="3" fill="#b45309"/>
+<text x="300" y="162" font-size="12" fill="#0f172a">11450 tps</text>
 <text x="16" y="202" font-size="12" font-weight="600" fill="#334155">rr-8x1k</text>
 <text x="142" y="224" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="210" width="629" height="16" rx="3" fill="#2563eb"/>
-<text x="787" y="224" font-size="12" fill="#0f172a">48989 tps</text>
+<rect x="150" y="210" width="619" height="16" rx="3" fill="#2563eb"/>
+<text x="777" y="224" font-size="12" fill="#0f172a">49887 tps</text>
 <text x="142" y="248" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
 <rect x="150" y="234" width="680" height="16" rx="3" fill="#64748b"/>
-<text x="838" y="248" font-size="12" fill="#0f172a">52918 tps</text>
+<text x="838" y="248" font-size="12" fill="#0f172a">54739 tps</text>
 <text x="142" y="272" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="258" width="651" height="16" rx="3" fill="#0f766e"/>
-<text x="809" y="272" font-size="12" fill="#0f172a">50686 tps</text>
+<rect x="150" y="258" width="662" height="16" rx="3" fill="#0f766e"/>
+<text x="820" y="272" font-size="12" fill="#0f172a">53303 tps</text>
 <text x="142" y="296" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
 <rect x="150" y="282" width="474" height="16" rx="3" fill="#b45309"/>
-<text x="632" y="296" font-size="12" fill="#0f172a">36964 tps</text>
+<text x="632" y="296" font-size="12" fill="#0f172a">38235 tps</text>
 <text x="16" y="336" font-size="12" font-weight="600" fill="#334155">crr</text>
 <text x="142" y="358" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="344" width="33" height="16" rx="3" fill="#2563eb"/>
-<text x="191" y="358" font-size="12" fill="#0f172a">2589 tps</text>
+<rect x="150" y="344" width="35" height="16" rx="3" fill="#2563eb"/>
+<text x="193" y="358" font-size="12" fill="#0f172a">2821 tps</text>
 <text x="142" y="382" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="368" width="43" height="16" rx="3" fill="#64748b"/>
-<text x="201" y="382" font-size="12" fill="#0f172a">3403 tps</text>
+<rect x="150" y="368" width="45" height="16" rx="3" fill="#64748b"/>
+<text x="203" y="382" font-size="12" fill="#0f172a">3630 tps</text>
 <text x="142" y="406" text-anchor="end" font-size="12" fill="#475569">hev</text>
 <rect x="150" y="392" width="38" height="16" rx="3" fill="#0f766e"/>
-<text x="196" y="406" font-size="12" fill="#0f172a">2977 tps</text>
+<text x="196" y="406" font-size="12" fill="#0f172a">3125 tps</text>
 <text x="142" y="430" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
 <rect x="150" y="416" width="25" height="16" rx="3" fill="#b45309"/>
-<text x="183" y="430" font-size="12" fill="#0f172a">1976 tps</text>
+<text x="183" y="430" font-size="12" fill="#0f172a">2058 tps</text>
 </svg>
