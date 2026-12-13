@@ -257,7 +257,7 @@ run_scenario() {
     sleep "$SETTLE"
     set -- $(engine_memory)
     printf '{"engine":"%s","scenario":"%s","rep":%s,"value":"%s","unit":"%s","cpu_pct":%s,"rss_kb":%s,"pss_kb":%s,"rss_after_kb":%s,"pss_after_kb":%s,"settle_s":%s,"mtu":%s,"queues":%s}\n' "$engine" "$scenario" "$rep" "$value" "$unit" "$cpu_pct" "$peak_rss" "$peak_pss" "$1" "$2" "$SETTLE" "$MTU" "$QUEUES" >> "$RESULTS"
-    printf "  %-18s %-12s rep %s: %s %s cpu %s%% rss %s KB, %s KB after %ss idle\n" "$engine" "$scenario" "$rep" "$value" "$unit" "$cpu_pct" "$peak_rss" "$1" "$SETTLE"
+    printf "  %-18s %-12s rep %s: %s %s cpu %s%% pss %s KB, %s KB after %ss idle\n" "$engine" "$scenario" "$rep" "$value" "$unit" "$cpu_pct" "$peak_pss" "$2" "$SETTLE"
 }
 
 rep=1
@@ -288,7 +288,7 @@ rows = [json.loads(l) for l in open(sys.argv[1]) if l.strip()]
 groups = {}
 for r in rows:
     groups.setdefault((r["engine"], r["scenario"]), []).append(r)
-lines = ["| engine | scenario | median | cpu % | max rss MB | rss after idle MB |", "|---|---|---:|---:|---:|---:|"]
+lines = ["| engine | scenario | median | cpu % | max pss MB | pss after idle MB |", "|---|---|---:|---:|---:|---:|"]
 for (engine, scenario), rs in groups.items():
     def num(v):
         try:
@@ -298,9 +298,9 @@ for (engine, scenario), rs in groups.items():
     vals = sorted(rs, key=lambda r: num(r["value"]))
     mid = vals[len(vals) // 2]
     cpu = statistics.median(r["cpu_pct"] for r in rs)
-    rss = max(r["rss_kb"] for r in rs) / 1024
-    after = max(r.get("rss_after_kb", 0) for r in rs) / 1024
-    lines.append(f"| {engine} | {scenario} | {mid['value']} {mid['unit']} | {cpu:.0f} | {rss:.1f} | {after:.1f} |")
+    pss = max(r["pss_kb"] for r in rs) / 1024
+    after = max(r.get("pss_after_kb", 0) for r in rs) / 1024
+    lines.append(f"| {engine} | {scenario} | {mid['value']} {mid['unit']} | {cpu:.0f} | {pss:.1f} | {after:.1f} |")
 open(sys.argv[2], "w").write("\n".join(lines) + "\n")
 print("\n".join(lines))
 PY
