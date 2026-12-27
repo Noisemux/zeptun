@@ -113,7 +113,7 @@ jobs:
             printf '## Machine\n\n'
             cat bench-results/runner.md
             printf '\n## Method\n\n'
-            printf 'Two network namespaces joined by a veth pair. Traffic enters the tunnel device (MTU 8500), leaves through the same SOCKS5 server (hev-socks5-server) for every engine, and reaches the servers in the second namespace. Engines are interleaved: each round starts every engine once and runs every scenario against it, so background noise spreads evenly. CPU comes from `/proc/<pid>/stat` and memory from `VmRSS`, summed over all processes of an engine.\n\n'
+            printf 'Two network namespaces joined by a veth pair. Traffic enters the tunnel device (MTU 8500), leaves through the same SOCKS5 server (hev-socks5-server) for every engine, and reaches the servers in the second namespace. Engines are interleaved: each round starts every engine once and runs every scenario against it, so background noise spreads evenly. CPU comes from `/proc/<pid>/stat` and memory from `Pss` in `/proc/<pid>/smaps_rollup`, summed over all processes of an engine so shared pages count once.\n\n'
             printf 'Duration %s s per scenario, %s rounds, %s queues. Memory is read twice: the highest sample while the scenario runs, and again after %s s of idle, which shows whether an engine gives the memory back.\n\n' "${DURATION}" "${REPEAT}" "${QUEUES}" "${SETTLE}"
             printf '## Throughput\n\n![throughput](throughput.svg)\n\n'
             printf '## CPU\n\n![cpu](cpu.svg)\n\n'
