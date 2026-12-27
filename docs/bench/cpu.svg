@@ -4,54 +4,54 @@
 <text x="16" y="42" font-size="12" fill="#64748b">median of the repeats, all engine threads &#183; lower is better</text>
 <text x="16" y="68" font-size="12" font-weight="600" fill="#334155">tcp-up-1</text>
 <text x="142" y="90" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="76" width="249" height="16" rx="3" fill="#2563eb"/>
-<text x="407" y="90" font-size="12" fill="#0f172a">99.85 %</text>
+<rect x="150" y="76" width="259" height="16" rx="3" fill="#2563eb"/>
+<text x="417" y="90" font-size="12" fill="#0f172a">99.55 %</text>
 <text x="142" y="114" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="100" width="228" height="16" rx="3" fill="#64748b"/>
-<text x="386" y="114" font-size="12" fill="#0f172a">91.60 %</text>
+<rect x="150" y="100" width="193" height="16" rx="3" fill="#64748b"/>
+<text x="351" y="114" font-size="12" fill="#0f172a">74.10 %</text>
 <text x="142" y="138" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="124" width="240" height="16" rx="3" fill="#0f766e"/>
-<text x="398" y="138" font-size="12" fill="#0f172a">96.25 %</text>
+<rect x="150" y="124" width="250" height="16" rx="3" fill="#0f766e"/>
+<text x="408" y="138" font-size="12" fill="#0f172a">96.15 %</text>
 <text x="142" y="162" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="148" width="449" height="16" rx="3" fill="#b45309"/>
-<text x="607" y="162" font-size="12" fill="#0f172a">180 %</text>
+<rect x="150" y="148" width="437" height="16" rx="3" fill="#b45309"/>
+<text x="595" y="162" font-size="12" fill="#0f172a">168 %</text>
 <text x="16" y="202" font-size="12" font-weight="600" fill="#334155">tcp-up-10</text>
 <text x="142" y="224" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="210" width="473" height="16" rx="3" fill="#2563eb"/>
-<text x="631" y="224" font-size="12" fill="#0f172a">190 %</text>
+<rect x="150" y="210" width="464" height="16" rx="3" fill="#2563eb"/>
+<text x="622" y="224" font-size="12" fill="#0f172a">178 %</text>
 <text x="142" y="248" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="234" width="351" height="16" rx="3" fill="#64748b"/>
-<text x="509" y="248" font-size="12" fill="#0f172a">141 %</text>
+<rect x="150" y="234" width="357" height="16" rx="3" fill="#64748b"/>
+<text x="515" y="248" font-size="12" fill="#0f172a">137 %</text>
 <text x="142" y="272" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="258" width="458" height="16" rx="3" fill="#0f766e"/>
-<text x="616" y="272" font-size="12" fill="#0f172a">184 %</text>
+<rect x="150" y="258" width="437" height="16" rx="3" fill="#0f766e"/>
+<text x="595" y="272" font-size="12" fill="#0f172a">168 %</text>
 <text x="142" y="296" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
 <rect x="150" y="282" width="680" height="16" rx="3" fill="#b45309"/>
-<text x="838" y="296" font-size="12" fill="#0f172a">272 %</text>
+<text x="838" y="296" font-size="12" fill="#0f172a">261 %</text>
 <text x="16" y="336" font-size="12" font-weight="600" fill="#334155">tcp-down-1</text>
 <text x="142" y="358" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="344" width="249" height="16" rx="3" fill="#2563eb"/>
-<text x="407" y="358" font-size="12" fill="#0f172a">99.90 %</text>
+<rect x="150" y="344" width="260" height="16" rx="3" fill="#2563eb"/>
+<text x="418" y="358" font-size="12" fill="#0f172a">99.85 %</text>
 <text x="142" y="382" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="368" width="248" height="16" rx="3" fill="#64748b"/>
-<text x="406" y="382" font-size="12" fill="#0f172a">99.65 %</text>
+<rect x="150" y="368" width="260" height="16" rx="3" fill="#64748b"/>
+<text x="418" y="382" font-size="12" fill="#0f172a">99.70 %</text>
 <text x="142" y="406" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="392" width="248" height="16" rx="3" fill="#0f766e"/>
-<text x="406" y="406" font-size="12" fill="#0f172a">99.55 %</text>
+<rect x="150" y="392" width="260" height="16" rx="3" fill="#0f766e"/>
+<text x="418" y="406" font-size="12" fill="#0f172a">99.80 %</text>
 <text x="142" y="430" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="416" width="409" height="16" rx="3" fill="#b45309"/>
-<text x="567" y="430" font-size="12" fill="#0f172a">164 %</text>
+<rect x="150" y="416" width="398" height="16" rx="3" fill="#b45309"/>
+<text x="556" y="430" font-size="12" fill="#0f172a">153 %</text>
 <text x="16" y="470" font-size="12" font-weight="600" fill="#334155">tcp-down-10</text>
 <text x="142" y="492" text-anchor="end" font-size="12" fill="#475569">zeptun-hybrid</text>
-<rect x="150" y="478" width="553" height="16" rx="3" fill="#2563eb"/>
-<text x="711" y="492" font-size="12" fill="#0f172a">222 %</text>
+<rect x="150" y="478" width="579" height="16" rx="3" fill="#2563eb"/>
+<text x="737" y="492" font-size="12" fill="#0f172a">222 %</text>
 <text x="142" y="516" text-anchor="end" font-size="12" fill="#475569">zeptun-userspace</text>
-<rect x="150" y="502" width="459" height="16" rx="3" fill="#64748b"/>
-<text x="617" y="516" font-size="12" fill="#0f172a">184 %</text>
+<rect x="150" y="502" width="492" height="16" rx="3" fill="#64748b"/>
+<text x="650" y="516" font-size="12" fill="#0f172a">189 %</text>
 <text x="142" y="540" text-anchor="end" font-size="12" fill="#475569">hev</text>
-<rect x="150" y="526" width="509" height="16" rx="3" fill="#0f766e"/>
-<text x="667" y="540" font-size="12" fill="#0f172a">204 %</text>
+<rect x="150" y="526" width="545" height="16" rx="3" fill="#0f766e"/>
+<text x="703" y="540" font-size="12" fill="#0f172a">209 %</text>
 <text x="142" y="564" text-anchor="end" font-size="12" fill="#475569">tun2socks</text>
-<rect x="150" y="550" width="661" height="16" rx="3" fill="#b45309"/>
-<text x="819" y="564" font-size="12" fill="#0f172a">265 %</text>
+<rect x="150" y="550" width="672" height="16" rx="3" fill="#b45309"/>
+<text x="830" y="564" font-size="12" fill="#0f172a">258 %</text>
 </svg>
