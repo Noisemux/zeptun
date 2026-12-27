@@ -856,10 +856,15 @@ pub fn Tcp(comptime W: type) type {
                         var flags: u8 = ACK;
                         if (c.fin_sent and g.len == c.tx_bytes and seqLe(c.snd_max, c.snd_una +% g.len +% 1)) flags |= FIN;
                         t.sendSegment(w, c, c.snd_una, flags, parts[0..g.n], g.len, false);
+                        // An RTO rewinds snd_nxt. Account for the retransmit before
+                        // normal output can send the same sequence range again.
+                        const end = c.snd_una +% g.len +% @as(u32, @intFromBool(flags & FIN != 0));
+                        if (seqLt(c.snd_nxt, end)) c.snd_nxt = end;
                         w.counters.inc(.tcp_retransmits);
                     }
                 } else if (c.fin_sent) {
                     t.sendSegment(w, c, c.snd_una, FIN | ACK, &.{}, 0, false);
+                    c.snd_nxt = c.snd_max;
                     w.counters.inc(.tcp_retransmits);
                 }
                 c.rtt_timing = false;

@@ -1244,3 +1244,53 @@ test "tcp simulation seeded scenarios" {
         };
     }
 }
+
+test "tcp RTO sends the oldest data once per flush" {
+    try expectSingleTimeoutSend(false);
+}
+
+test "tcp RTO sends a standalone FIN once per flush" {
+    try expectSingleTimeoutSend(true);
+}
+
+fn expectSingleTimeoutSend(fin_only: bool) !void {
+    if (!sys.is_linux) return error.SkipZigTest;
+    var prng = std.Random.DefaultPrng.init(42);
+    const sim = try Sim.create(std.testing.allocator, .{ .prng = &prng });
+    defer sim.destroy();
+    sim.to_engine = .{};
+    sim.to_client = .{ .delay_ms = 1 };
+    sim.client.total = if (fin_only) 0 else 64 * 1024;
+    const w = sim.w;
+    for (0..1000) |_| {
+        try sim.step(1);
+        var it = w.tcp.conns.iterator();
+        const c = w.tcp.conns.value(it.next() orelse continue);
+        if (c.snd_wnd == 0 or !c.rto_timer.active) continue;
+        if (fin_only) {
+            if (!c.fin_sent or c.tx_bytes != 0) continue;
+        } else if (c.state != .established or c.tx_bytes == 0) continue;
+        if (!seqLt(c.snd_una, c.snd_max)) continue;
+
+        // Hold back ACKs and expire the timer before the next output pass.
+        const start = sim.to_client.queue.items.len;
+        const oldest = c.snd_una;
+        w.wheel.cancel(&c.rto_timer);
+        SimWorker.onTimer(w, &c.rto_timer);
+        w.tcp.flush(w);
+        if (sim.failure) |err| return err;
+        var copies: usize = 0;
+        for (sim.to_client.queue.items[start..]) |packet| {
+            const p = try parse.parse(packet.data);
+            if (p.l4.tcp.seq != oldest) continue;
+            if (if (fin_only) p.l4.tcp.flags.fin else p.payload_len > 0) copies += 1;
+        }
+        try std.testing.expectEqual(@as(usize, 1), copies);
+        try std.testing.expect(seqGt(c.snd_nxt, oldest));
+        try std.testing.expect(!c.rtt_timing);
+        try sim.checkInvariants();
+        try sim.runReliable(.{ .prng = &prng });
+        return;
+    }
+    return error.NoOutstandingData;
+}
