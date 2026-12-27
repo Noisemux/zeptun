@@ -3,6 +3,13 @@ name: benchmark
 on:
   workflow_dispatch:
     inputs:
+      platform:
+        description: Runner platform
+        type: choice
+        options:
+          - arm64
+          - x64
+        default: arm64
       duration:
         description: Seconds per scenario
         type: string
@@ -34,7 +41,9 @@ env:
 
 jobs:
   compare:
-    runs-on: ubuntu-24.04
+    runs-on: ${{ (inputs.platform || 'arm64') == 'x64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
+    env:
+      ARCH: ${{ (inputs.platform || 'arm64') == 'x64' && 'amd64' || 'arm64' }}
     steps:
       - uses: actions/checkout@v7
       - uses: mlugg/setup-zig@v2
@@ -50,6 +59,7 @@ jobs:
             printf '| cpu | %s |\n' "$(awk -F': ' '/model name/ {print $2; exit}' /proc/cpuinfo)"
             printf '| cpu cores | %s |\n' "$(nproc)"
             printf '| memory | %s |\n' "$(awk '/MemTotal/ {printf "%.1f GB", $2/1048576}' /proc/meminfo)"
+            printf '| arch | %s |\n' "$(uname -m)"
             printf '| kernel | %s |\n' "$(uname -sr)"
             printf '| zig | %s |\n' "$(zig version)"
             printf '| date | %s |\n' "$(date -u +%Y-%m-%d)"
@@ -64,10 +74,10 @@ jobs:
           make -C "$RUNNER_TEMP/hev-socks5-tunnel" -j"$(nproc)"
           git clone --depth 1 --recursive https://github.com/heiher/hev-socks5-server "$RUNNER_TEMP/hev-socks5-server"
           make -C "$RUNNER_TEMP/hev-socks5-server" -j"$(nproc)"
-          curl -sSL -o "$RUNNER_TEMP/t2s.zip" https://github.com/xjasonlyu/tun2socks/releases/download/v2.7.0/tun2socks-linux-amd64.zip
+          curl -sSL -o "$RUNNER_TEMP/t2s.zip" https://github.com/xjasonlyu/tun2socks/releases/download/v2.7.0/tun2socks-linux-${ARCH}.zip
           unzip -o "$RUNNER_TEMP/t2s.zip" -d "$RUNNER_TEMP/tun2socks"
-          chmod +x "$RUNNER_TEMP/tun2socks/tun2socks-linux-amd64"
-          curl -sSL https://github.com/SagerNet/sing-box/releases/download/v1.14.0/sing-box-1.14.0-linux-amd64.tar.gz | tar xz -C "$RUNNER_TEMP"
+          chmod +x "$RUNNER_TEMP/tun2socks/tun2socks-linux-${ARCH}"
+          curl -sSL https://github.com/SagerNet/sing-box/releases/download/v1.14.0/sing-box-1.14.0-linux-${ARCH}.tar.gz | tar xz -C "$RUNNER_TEMP"
 
       - name: allow unprivileged namespaces
         run: |
@@ -80,8 +90,8 @@ jobs:
       - name: throughput, latency and udp
         env:
           HEV: ${{ runner.temp }}/hev-socks5-tunnel/bin/hev-socks5-tunnel
-          TUN2SOCKS: ${{ runner.temp }}/tun2socks/tun2socks-linux-amd64
-          SINGBOX: ${{ runner.temp }}/sing-box-1.14.0-linux-amd64/sing-box
+          TUN2SOCKS: ${{ runner.temp }}/tun2socks/tun2socks-linux-${{ env.ARCH }}
+          SINGBOX: ${{ runner.temp }}/sing-box-1.14.0-linux-${{ env.ARCH }}/sing-box
           SOCKS_SERVER: ${{ runner.temp }}/hev-socks5-server/bin/hev-socks5-server
           IPERF3: /usr/bin/iperf3
           ENGINES: zeptun-userspace hev zeptun-hybrid singbox-system tun2socks singbox-gvisor
@@ -96,8 +106,8 @@ jobs:
       - name: footprint
         env:
           HEV: ${{ runner.temp }}/hev-socks5-tunnel/bin/hev-socks5-tunnel
-          TUN2SOCKS: ${{ runner.temp }}/tun2socks/tun2socks-linux-amd64
-          SINGBOX: ${{ runner.temp }}/sing-box-1.14.0-linux-amd64/sing-box
+          TUN2SOCKS: ${{ runner.temp }}/tun2socks/tun2socks-linux-${{ env.ARCH }}
+          SINGBOX: ${{ runner.temp }}/sing-box-1.14.0-linux-${{ env.ARCH }}/sing-box
           SOCKS_SERVER: ${{ runner.temp }}/hev-socks5-server/bin/hev-socks5-server
           ENGINES: zeptun hev singbox-system singbox-gvisor tun2socks
           TESTS: tcp:1000 udp:1000
@@ -142,7 +152,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: benchmark-results
+          name: benchmark-results-${{ inputs.platform || 'arm64' }}
           path: |
             bench-results
             footprint-results
